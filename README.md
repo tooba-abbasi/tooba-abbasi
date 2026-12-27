@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Tooba Abbasi 👋
 
-<!--
-**tooba-abbasi/tooba-abbasi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI & Product · Bioinformatics**
 
-Here are some ideas to get you started:
+I work in Product at Jones Software, building AI solutions for complex, real-world problems. My work spans product discovery, prompt engineering, agent development and LLM evaluation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also hold an MS in Bioinformatics, with research focused on family-based genomic analysis and the genetics of autism spectrum disorder.
+
+### Areas of interest
+
+- AI product management and strategy
+- LLM evaluation and prompt engineering
+- Intelligent agents and workflow automation
+- Computational genomics and bioinformatics
+
+### Research project
+
+[**Variant Calling and Annotation**](https://github.com/tooba-abbasi/Variant-Calling-And-Annotation)
+
+A germline variant discovery and functional annotation workflow using Bash, GATK, BWA, SAMtools and ANNOVAR.
+
+### Connect with me
+
+I'm always happy to talk about AI products, LLM evaluation, agents in production and computational research.
+
+[LinkedIn](https://www.linkedin.com/in/tooba-abbasi/)
