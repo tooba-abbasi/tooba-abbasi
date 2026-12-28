@@ -31,9 +31,14 @@ Projects without a link are private. The independent demonstrations use fictiona
 
 ## 🛠️ Tools I work with
 
-**Genomics:** GATK · BWA · SAMtools · BCFtools · SRA Toolkit · ExomeDepth · ANNOVAR  
-**Languages:** Python · R · Bash · TypeScript  
-**AI:** LLM evaluation · prompt engineering · agents and workflow automation
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+**Genomics**  
+![GATK](https://img.shields.io/badge/GATK-2E7D6B?style=flat) ![BWA](https://img.shields.io/badge/BWA-2E7D6B?style=flat) ![SAMtools](https://img.shields.io/badge/SAMtools-2E7D6B?style=flat) ![BCFtools](https://img.shields.io/badge/BCFtools-2E7D6B?style=flat) ![SRA Toolkit](https://img.shields.io/badge/SRA_Toolkit-2E7D6B?style=flat) ![ExomeDepth](https://img.shields.io/badge/ExomeDepth-2E7D6B?style=flat) ![ANNOVAR](https://img.shields.io/badge/ANNOVAR-2E7D6B?style=flat)
+
+**AI**  
+![LLM evaluation](https://img.shields.io/badge/LLM_evaluation-6B4FBB?style=flat) ![Prompt engineering](https://img.shields.io/badge/Prompt_engineering-6B4FBB?style=flat) ![Agents](https://img.shields.io/badge/Agents-6B4FBB?style=flat) ![Workflow automation](https://img.shields.io/badge/Workflow_automation-6B4FBB?style=flat)
 
 ## 💬 Let's talk
 
