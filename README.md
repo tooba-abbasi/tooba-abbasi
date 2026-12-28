@@ -40,3 +40,7 @@ Projects without a link are private. The independent demonstrations use fictiona
 I'm always happy to talk about AI products, LLM evaluation, agents in production and computational research.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/tooba-abbasi/)
+
+---
+
+![Profile views](https://komarev.com/ghpvc/?username=tooba-abbasi&color=blue&style=flat&label=Profile+views)
