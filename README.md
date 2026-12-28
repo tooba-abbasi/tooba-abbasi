@@ -1,29 +1,41 @@
 # Hi, I'm Tooba Abbasi 👋
 
-**AI & Product · Bioinformatics**
+**AI & Product at Jones Software · MS Bioinformatics**
 
-I work in Product at Jones Software, building AI solutions for complex, real-world problems. My work spans product discovery, prompt engineering, agent development and LLM evaluation.
+I build AI products for complex, real-world problems: product discovery, prompt engineering, agent development and LLM evaluation. My research background is in computational genomics, with a focus on family-based analysis and the genetics of autism spectrum disorder.
 
-I also hold an MS in Bioinformatics, with research focused on family-based genomic analysis and the genetics of autism spectrum disorder.
+I like work that sits between the two: turning messy data and vague questions into systems that are reliable, measurable and easy to re-run.
 
-## Selected projects
+---
+
+## 🧬 Bioinformatics
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**Exome Variant-Calling Pipeline**](https://github.com/tooba-abbasi/exome-variant-calling-pipeline) | Resumable pipeline from FASTQ to filtered variant calls on hg38, with automatic reference setup and per-step logging. | Bash, fastp, BWA-MEM, SAMtools, GATK4 |
+| [**Joint Genotyping from SRA on Colab**](https://github.com/tooba-abbasi/sra-region-joint-genotyping) | Joint-genotypes selected genes across public exomes on a free Colab session by streaming only the reads that are needed. | Python, SRA Toolkit, BWA, GATK4 |
+| [**Exome CNV Calling with Matched Reference Panels**](https://github.com/tooba-abbasi/exome-cnv-matched-reference) | Removes a reference-panel artifact that distorts copy-number calls on chromosome X. | R, ExomeDepth |
+| [**GEO Expression Comparison**](https://github.com/tooba-abbasi/geo-de-meta-analysis) | Standardizes differential-expression tables from several GEO datasets and finds genes that recur across them. | Python, pandas |
+| [**Variant Calling and Annotation**](https://github.com/tooba-abbasi/Variant-Calling-And-Annotation) | Step-by-step germline variant calling and functional annotation workflow. | Bash, GATK, ANNOVAR |
+
+## 🤖 AI & Product
 
 | Project | Focus |
 | --- | --- |
+| [**LLM Evaluation Lab**](https://github.com/tooba-abbasi/llm-evaluation-lab) | A Python-based evaluation framework for comparing structured outputs, identifying regressions and evaluating reliability using synthetic test cases. |
 | **AI Product Management Toolkit** | Product discovery, prioritization, requirements, success metrics, evaluation and release planning through an illustrative product scenario. |
-| **LLM Evaluation Lab** | A Python-based evaluation framework for comparing structured outputs, identifying regressions and evaluating reliability using synthetic test cases. |
 | **Intelligent Document Agent** | A TypeScript prototype exploring structured extraction, deterministic validation, source evidence and human review using fictional documents. |
 | **AI Product Portfolio** | High-level product case studies and independent exercises covering problem discovery, AI workflow design and evaluation. |
-| **Variant Calling and Annotation** | A germline variant-processing workflow using Bash, GATK, BWA, SAMtools and ANNOVAR. |
 
-My AI project repositories are private. The independent demonstrations use fictional scenarios and synthetic data, with AI-assisted development. They do not reproduce proprietary work systems or claim production results.
+Projects without a link are private. The independent demonstrations use fictional scenarios and synthetic data, with AI-assisted development. They do not reproduce proprietary work systems or claim production results.
 
-## Areas of interest
+## 🛠️ Tools I work with
 
-- AI product management and strategy
-- LLM evaluation and prompt engineering
-- Intelligent agents and workflow automation
-- Computational genomics and bioinformatics
+**Genomics:** GATK · BWA · SAMtools · BCFtools · SRA Toolkit · ExomeDepth · ANNOVAR
+**Languages:** Python · R · Bash · TypeScript
+**AI:** LLM evaluation · prompt engineering · agents and workflow automation
+
+## 💬 Let's talk
 
 I'm always happy to talk about AI products, LLM evaluation, agents in production and computational research.
 
