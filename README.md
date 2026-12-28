@@ -31,8 +31,8 @@ Projects without a link are private. The independent demonstrations use fictiona
 
 ## 🛠️ Tools I work with
 
-**Genomics:** GATK · BWA · SAMtools · BCFtools · SRA Toolkit · ExomeDepth · ANNOVAR
-**Languages:** Python · R · Bash · TypeScript
+**Genomics:** GATK · BWA · SAMtools · BCFtools · SRA Toolkit · ExomeDepth · ANNOVAR  
+**Languages:** Python · R · Bash · TypeScript  
 **AI:** LLM evaluation · prompt engineering · agents and workflow automation
 
 ## 💬 Let's talk
