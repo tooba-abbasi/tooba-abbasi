@@ -8,6 +8,18 @@ I like work that sits between the two: turning messy data and vague questions in
 
 ---
 
+## 🧰 Open-source tools
+
+Small command-line tools with tests and synthetic examples. Each installs with `pip` from a clone.
+
+| Tool | What it does |
+| --- | --- |
+| [**excel-gene-guard**](https://github.com/tooba-abbasi/excel-gene-guard) | Finds and repairs gene symbols that Excel turned into dates (SEPT2 → "2-Sep") in CSV, TSV and XLSX files. |
+| [**stat-recheck**](https://github.com/tooba-abbasi/stat-recheck) | Reads a manuscript and flags reported p values that do not match their test statistics. |
+| [**vcf-lens**](https://github.com/tooba-abbasi/vcf-lens) | Turns a VCF file into one self-contained HTML quality report. [Example report](https://tooba-abbasi.github.io/vcf-lens/) |
+| [**fastq-peek**](https://github.com/tooba-abbasi/fastq-peek) | A quality summary of a FASTQ file in about a second, with no dependencies. [Example report](https://tooba-abbasi.github.io/fastq-peek/) |
+| [**colab-resume**](https://github.com/tooba-abbasi/colab-resume) | Runs long job lists on Google Colab so a disconnect only costs the jobs in flight. |
+
 ## 🧬 Bioinformatics
 
 | Project | What it does | Stack |
